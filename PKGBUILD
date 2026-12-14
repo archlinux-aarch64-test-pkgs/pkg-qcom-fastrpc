@@ -2,8 +2,8 @@
 # Upstream: https://github.com/qualcomm/fastrpc
 
 pkgname=qcom-fastrpc
-pkgver=1.0.9
-pkgrel=2
+pkgver=1.0.10
+pkgrel=1
 pkgdesc="Qualcomm FastRPC user-space libraries and DSP RPC daemons"
 arch=('aarch64' 'x86_64' 'armv7h')
 url="https://github.com/qualcomm/fastrpc"
@@ -54,7 +54,8 @@ package() {
   install -Dm644 "$srcdir/qcom-fastrpc-setup-dsp.service" \
     "$pkgdir/usr/lib/systemd/system/qcom-fastrpc-setup-dsp.service"
 
-  for daemon in adsprpcd adsprpcd_audiopd cdsp1rpcd cdsprpcd gdsp0rpcd gdsp1rpcd sdsprpcd; do
+  for daemon in adsprpcd adsprpcd@ adsprpcd_audiopd adsprpcd_audiopd@ cdsp1rpcd cdsprpcd \
+    cdsprpcd@ gdsp0rpcd gdsp1rpcd sdsprpcd; do
     install -Dm644 "$srcdir/qcom-fastrpc-setup-dsp.conf" \
       "$pkgdir/usr/lib/systemd/system/$daemon.service.d/qcom-fastrpc-setup-dsp.conf"
   done

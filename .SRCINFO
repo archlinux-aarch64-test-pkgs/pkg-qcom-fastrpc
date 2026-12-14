@@ -1,7 +1,7 @@
 pkgbase = qcom-fastrpc
 	pkgdesc = Qualcomm FastRPC user-space libraries and DSP RPC daemons
-	pkgver = 1.0.9
-	pkgrel = 2
+	pkgver = 1.0.10
+	pkgrel = 1
 	url = https://github.com/qualcomm/fastrpc
 	install = qcom-fastrpc.install
 	arch = aarch64
@@ -19,7 +19,7 @@ pkgbase = qcom-fastrpc
 	conflicts = qcom-fastrpc-git
 	conflicts = quic-fastrpc-git
 	conflicts = quic-fastrpc
-	source = qcom-fastrpc::git+https://github.com/qualcomm/fastrpc.git#tag=v1.0.9
+	source = qcom-fastrpc::git+https://github.com/qualcomm/fastrpc.git#tag=v1.0.10
 	source = setup-dsp.sh
 	source = qcom-fastrpc-setup-dsp.service
 	source = qcom-fastrpc-setup-dsp.conf
